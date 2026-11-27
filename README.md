@@ -1,4 +1,4 @@
-<img src="Twitter_heading-min.png" alt="Matej Varga – geodesy and geomatics" width="100%"/>
+<img src="banner.jpg" alt="Geodetic and reality capture instruments: laser scanners, total station, GNSS, level, camera, drone" width="100%"/>
 
 # Hi 👋, I'm Matej Varga
 
