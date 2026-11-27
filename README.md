@@ -1,82 +1,68 @@
-[<img src="https://github.com/mvarga1989/mvarga1989/blob/main/Twitter_heading-min.png"/>]()
+<img src="Twitter_heading-min.png" alt="Matej Varga – geodesy and geomatics" width="100%"/>
 
-# Hi 👋! I am Matej Varga and this is my Github repository. 
-I am working as a postdoctoral scientist and teaching assistant at the [ETH Zürich](https://ethz.ch/de.html), [Institute of Geodesy and Photogrammetry](https://igp.ethz.ch/) in the group of [Geosensors and Engineering Geodesy](https://gseg.igp.ethz.ch/) led by Prof. Dr. [Andreas Wieser](https://gseg.igp.ethz.ch/people/group-head/prof-dr--andreas-wieser.html).
-- Homepage is available here [:link:](https://mvarga1989.github.io/Matej_Varga/).
-- CV  is available here [:link:](https://drive.google.com/file/d/0B_VRy7Z0L1BJWl9MaW43bnJaSFk/view?usp=sharing&resourcekey=0-ESGCxB8uDrtY4nJ2B8ws0w).
-- All personal links (linktree) are  available here [:link:](https://mvarga1989.github.io/mvarga1989_linktree/).
+# Hi 👋, I'm Matej Varga
 
-## Table of contents
-<!-- toc -->
+Postdoctoral scientist, lecturer and teaching assistant at [ETH Zürich](https://ethz.ch/de.html), [Institute of Geodesy and Photogrammetry](https://igp.ethz.ch/), in the [Geosensors and Engineering Geodesy](https://gseg.igp.ethz.ch/) group led by [Prof. Dr. Andreas Wieser](https://gseg.igp.ethz.ch/people/group-head/prof-dr--andreas-wieser.html).
 
-- [Contact](#contact)
-  * [Professional Networks](#professional-networks)
-- [Community lists that I maintain](#community-lists-that-i-maintain)
-  * [Career](#career)
-  * [Knowledge, data, publications](#knowledge-data-publications)
-  * [Reality capture](#reality-capture)
-  * [GNSS](#gnss)
-- [GitHub Metrics](#github-metrics)
+I work on **engineering, satellite, physical and geometric geodesy**: high-precision GNSS, geodetic reference systems, laser scanning and 3D reality capture, geodetic monitoring, and gravity, geoid and magnetic field modelling.
 
-<!-- tocstop -->
-
-## Contact
-
-Interested in academic or industry collaboration?
-<div align="center">
-  <a href="http://hr.linkedin.com/in/vargamatej/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href = "mailto:mvarga1989@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- 
-</div>
-
-[Digital visit card (vcard)](https://github.com/mvarga1989/mvarga1989_linktree/blob/main/images/Matej_Varga_ETH.vcf):
-<p align="center">
-<img src="/QR_code_vcard_vcf.png" alt="alt text" width="200px">
+<p align="left">
+  <a href="https://mvarga1989.github.io/Matej_Varga/"><img src="https://img.shields.io/badge/Homepage-0A66C2?style=for-the-badge&logo=hugo&logoColor=white" alt="Homepage"/></a>
+  <a href="https://drive.google.com/file/d/0B_VRy7Z0L1BJWl9MaW43bnJaSFk/view?usp=sharing&resourcekey=0-ESGCxB8uDrtY4nJ2B8ws0w"><img src="https://img.shields.io/badge/CV-555555?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV"/></a>
+  <a href="https://mvarga1989.github.io/mvarga1989_linktree/"><img src="https://img.shields.io/badge/All%20links-43E55E?style=for-the-badge&logo=linktree&logoColor=white" alt="All links"/></a>
+  <a href="https://www.linkedin.com/in/vargamatej/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mvarga1989@gmail.com"><img src="https://img.shields.io/badge/E--mail-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 </p>
 
-### Professional Networks
-- Google Scholar [![Google Scholar](http://img.shields.io/badge/--4285F4?style=plastic&logo=Google-Scholar&logoColor=white)](https://scholar.google.com/citations?user=2W9hgJ8AAAAJ)
-- Orcid [![ORCID](https://img.shields.io/badge/-0000--0002--3453--169X-A6CE39?style=plastic&logo=ORCID&logoColor=white)](http://orcid.org/0000-0002-3453-169X)
-- ResearchGate [![ResearchGate](http://img.shields.io/badge/--00CCBB?style=plastic&logo=ResearchGate&logoColor=white)](https://www.researchgate.net/profile/Matej_Varga)
-- LinkedIn [![Linkedin](https://img.shields.io/badge/-Matej%20Varga-0077B5?style=plastic&logo=Linkedin&logoColor=white)](http://hr.linkedin.com/in/vargamatej)
-- [Twitter](https://twitter.com/mvarga17)
+<p align="left">
+  <a href="https://scholar.google.com/citations?user=2W9hgJ8AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="https://orcid.org/0000-0002-3453-169X"><img src="https://img.shields.io/badge/ORCID-0000--0002--3453--169X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/></a>
+  <a href="https://www.researchgate.net/profile/Matej_Varga"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
+  <a href="https://twitter.com/mvarga17"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="X (Twitter)"/></a>
+</p>
 
-## Community lists that I maintain
+Interested in academic or industry collaboration? Get in touch by [e-mail](mailto:mvarga1989@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/vargamatej/).
 
-**You wish to assist in making lists more useful, complete and accurate? Please send me an e-mail [:e-mail:](mailto:mvarga1989@gmail.com).**
+## 📚 Community lists that I maintain
 
-### Career
-- Job opportunities in geosciences and geospatial industry [:link:](https://github.com/mvarga1989/Awesome_Geospatial_jobs)
-- Geospatial events (conferences, workshops) [:link:](https://github.com/mvarga1989/Geoevents.git)
+Open, community-driven lists for the geodesy and geomatics community. Every list is checked automatically for broken links each week.
 
-### Knowledge, data, publications
-- Geospatial sciences journals, mostly focused on geodetic, geomatics, geoinformatics, and geophysics [:link:](https://github.com/mvarga1989/Geodetic_and_Geomatics_Journals)
-- Geospatial and geomatics industry blogs, magazines and websites [:link:](https://github.com/mvarga1989/The-list-of-geospatial-magazines)
-- Geospatial reference systems: learning resources and videos [:link:](https://github.com/mvarga1989/Geospatial_reference_systems_references)
+| Topic | List | What's inside |
+|---|---|---|
+| 🛰️ GNSS | [GNSS CORS and RTK networks](https://github.com/mvarga1989/The-list-of-GNSS-CORS-RTK-networks) | National, regional, private and community CORS/RTK networks and correction services |
+| 🛰️ GNSS | [Smartphone and low-cost GNSS datasets](https://github.com/mvarga1989/Awesome_list_of_free_smartphone_GNSS_datasets) | Free raw GNSS datasets for testing positioning and navigation algorithms |
+| 🛰️ GNSS | [GNSS tables](https://github.com/mvarga1989/An_awesome_list_of_GNSS_tables) | Signals, clocks, ephemerides, products, formats and antennas |
+| 📐 Geodesy | [Geospatial reference systems](https://github.com/mvarga1989/Geospatial_reference_systems_references) | Learning resources on ellipsoids, map projections and terrestrial/celestial reference systems |
+| 🏗️ Reality capture | [Photogrammetry and LiDAR datasets](https://github.com/mvarga1989/Datasets_Reality_capture_3Dmodelling) | Close-range, aerial and laser scanning datasets for 3D modelling |
+| 🏗️ Reality capture | [Laser scanners](https://github.com/mvarga1989/Awesome_Laser_scanners) | Terrestrial, handheld and drone laser scanners and software |
+| 🧰 Equipment | [Equipment manufacturers and resellers](https://github.com/mvarga1989/Geospatial_data_collection_equipment_manufacturers_and_resellers) | GNSS receivers, total stations, laser scanners, gravimeters, UAVs |
+| 📖 Knowledge | [Geodesy and geomatics journals](https://github.com/mvarga1989/Geodetic_and_Geomatics_Journals) | Journals in geodesy, geomatics, remote sensing, GIS and geophysics |
+| 📖 Knowledge | [Geospatial magazines and websites](https://github.com/mvarga1989/The-list-of-geospatial-magazines) | Industry magazines, web portals and educational video channels |
+| 💼 Career | [Geospatial jobs](https://github.com/mvarga1989/Awesome_Geospatial_jobs) | Job portals for geosciences and the geospatial industry, focus on Switzerland |
+| 📅 Career | [Geoevents](https://github.com/mvarga1989/Geoevents) | Conferences and trade fairs in geodesy, GNSS and geomatics |
 
-### Reality capture
-- Photogrammetry and LiDAR datasets (close-range images, aerial images, satellite images) to learn and master reality capture and 3D modelling [:link:](https://github.com/mvarga1989/Datasets_Reality_capture_3Dmodelling.git)
-- Terrestrial, airborne and handheld laser scanners and software [:link:](https://github.com/mvarga1989/Awesome_Laser_scanners)
+**Want to help make the lists more useful, complete and accurate?** Contributions are very welcome: open an issue or a pull request, or send me an [e-mail](mailto:mvarga1989@gmail.com). If a list has been useful in your work, please give it a ⭐ and share it with colleagues.
 
-### GNSS
-- Free low-cost and smartphone GNSS receiver datasets to test and improve navigation and GNSS positioning algorithms [:link:](https://github.com/mvarga1989/Awesome_list_of_free_smartphone_GNSS_datasets)
-- GNSS CORS networks [:link:](https://github.com/mvarga1989/The-list-of-GNSS-CORS-RTK-networks)
-- Geospatial data collection equipment manufacturers and resellers (GNSS, laser scanners, total stations, UAV) [:link:](https://github.com/mvarga1989/Geospatial_data_collection_equipment_manufacturers_and_resellers)
-- GNSS tables (clocks, ephemeris, antennas) [:link:](https://github.com/mvarga1989/An_awesome_list_of_GNSS_tables)
+<details>
+<summary>📇 Digital business card (vCard)</summary>
 
+[Download the vCard](https://github.com/mvarga1989/mvarga1989_linktree/blob/main/images/Matej_Varga_ETH.vcf) or scan the QR code:
 
-## GitHub Metrics
-![Metrics](https://metrics.lecoq.io/mvarga1989?template=classic&base.header=0&gists=1&lines=1&config.timezone=America%2FToronto)
-[![GitHub followers](https://img.shields.io/github/followers/mvarga1989?logo=GitHub&style=for-the-badge)](https://github.com/mvarga1989)
-[![GitHub Stars](https://img.shields.io/github/stars/mvarga1989?logo=github&style=for-the-badge)](https://github.com/mvarga1989) 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mvarga1989)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mvarga1989)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mvarga1989)
+<p align="center"><img src="QR_code_vcard_vcf.png" alt="vCard QR code" width="200px"></p>
+</details>
 
+## 📊 GitHub stats
 
-<div align="center">
-  <a href="https://github.com/mvarga1989">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mvarga1989&show_icons=true&theme=normal&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mvarga1989&layout=compact&langs_count=7"/>
-</div>
-</div>
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=mvarga1989&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mvarga1989&layout=compact&langs_count=7" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mvarga1989&theme=default" alt="Profile details"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mvarga1989"><img src="https://img.shields.io/github/followers/mvarga1989?logo=github&style=for-the-badge" alt="GitHub followers"/></a>
+  <a href="https://github.com/mvarga1989"><img src="https://img.shields.io/github/stars/mvarga1989?logo=github&style=for-the-badge" alt="GitHub stars"/></a>
+</p>
