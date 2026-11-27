@@ -52,6 +52,7 @@ Interested in academic or industry collaboration?
 ### Knowledge, data, publications
 - Geospatial sciences journals, mostly focused on geodetic, geomatics, geoinformatics, and geophysics [:link:](https://github.com/mvarga1989/Geodetic_and_Geomatics_Journals)
 - Geospatial and geomatics industry blogs, magazines and websites [:link:](https://github.com/mvarga1989/The-list-of-geospatial-magazines)
+- Geospatial reference systems: learning resources and videos [:link:](https://github.com/mvarga1989/Geospatial_reference_systems_references)
 
 ### Reality capture
 - Photogrammetry and LiDAR datasets (close-range images, aerial images, satellite images) to learn and master reality capture and 3D modelling [:link:](https://github.com/mvarga1989/Datasets_Reality_capture_3Dmodelling.git)
@@ -60,7 +61,7 @@ Interested in academic or industry collaboration?
 ### GNSS
 - Free low-cost and smartphone GNSS receiver datasets to test and improve navigation and GNSS positioning algorithms [:link:](https://github.com/mvarga1989/Awesome_list_of_free_smartphone_GNSS_datasets)
 - GNSS CORS networks [:link:](https://github.com/mvarga1989/The-list-of-GNSS-CORS-RTK-networks)
-- GNSS receiver manufacturers [:link:](https://github.com/mvarga1989/Awesome_GNSSreceivers)
+- Geospatial data collection equipment manufacturers and resellers (GNSS, laser scanners, total stations, UAV) [:link:](https://github.com/mvarga1989/Geospatial_data_collection_equipment_manufacturers_and_resellers)
 - GNSS tables (clocks, ephemeris, antennas) [:link:](https://github.com/mvarga1989/An_awesome_list_of_GNSS_tables)
 
 
