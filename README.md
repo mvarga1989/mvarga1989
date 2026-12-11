@@ -38,6 +38,7 @@ Open, community-driven lists for the geodesy and geomatics community. Every list
 | 🧰 Equipment | [Equipment manufacturers and resellers](https://github.com/mvarga1989/Geospatial_data_collection_equipment_manufacturers_and_resellers) | GNSS receivers, total stations, laser scanners, gravimeters, UAVs |
 | 📖 Knowledge | [Geodesy and geomatics journals](https://github.com/mvarga1989/Geodetic_and_Geomatics_Journals) | Journals in geodesy, geomatics, remote sensing, GIS and geophysics |
 | 📖 Knowledge | [Geospatial magazines and websites](https://github.com/mvarga1989/The-list-of-geospatial-magazines) | Industry magazines, web portals and educational video channels |
+| 🌐 Web | [Open-source website audit tools](https://github.com/mvarga1989/Awesome-open-source-website-audit-tools) | Free and open-source tools to audit performance, accessibility, SEO, security and more |
 | 💼 Career | [Geospatial jobs](https://github.com/mvarga1989/Awesome_Geospatial_jobs) | Job portals for geosciences and the geospatial industry, focus on Switzerland |
 | 📅 Career | [Geoevents](https://github.com/mvarga1989/Geoevents) | Conferences and trade fairs in geodesy, GNSS and geomatics |
 
